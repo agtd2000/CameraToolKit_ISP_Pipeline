@@ -1,0 +1,10 @@
+^E:\PROJECTS\STUDY\CAMERATOOLKIT_PIPELINE\CMAKELISTS.TXT
+setlocal
+"D:\Program Files\CMake\bin\cmake.exe" -SE:/Projects/Study/CameraToolKit_pipeline -BE:/Projects/Study/CameraToolKit_pipeline/build3 --check-stamp-file E:/Projects/Study/CameraToolKit_pipeline/build3/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

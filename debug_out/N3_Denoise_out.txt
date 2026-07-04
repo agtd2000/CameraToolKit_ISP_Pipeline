@@ -1,0 +1,1 @@
+tag=N3_Denoise_out size=256x256 channels=1 depth=2 bit_depth=BitDepth(effective=12, container=16, low_aligned=yes, max_dn=4095) min=0 max=3936 mean=[2116.98, 0, 0, 0] stddev=[910.798, 0, 0, 0]

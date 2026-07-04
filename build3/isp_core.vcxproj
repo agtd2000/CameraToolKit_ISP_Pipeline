@@ -1,0 +1,323 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="MinSizeRel|x64">
+      <Configuration>MinSizeRel</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="RelWithDebInfo|x64">
+      <Configuration>RelWithDebInfo</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{C4724F65-C469-3B9F-BA3D-3A7FA4B3D273}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <VcpkgEnabled>false</VcpkgEnabled>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
+    <Platform>x64</Platform>
+    <ProjectName>isp_core</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="do_not_import_user.props" Condition="exists('do_not_import_user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">E:\Projects\Study\CameraToolKit_pipeline\build3\lib\Debug\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">isp_core.dir\Debug\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">isp_core</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">.lib</TargetExt>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">E:\Projects\Study\CameraToolKit_pipeline\build3\lib\Release\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">isp_core.dir\Release\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">isp_core</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Release|x64'">.lib</TargetExt>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">E:\Projects\Study\CameraToolKit_pipeline\build3\lib\MinSizeRel\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">isp_core.dir\MinSizeRel\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">isp_core</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">.lib</TargetExt>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">E:\Projects\Study\CameraToolKit_pipeline\build3\lib\RelWithDebInfo\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">isp_core.dir\RelWithDebInfo\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">isp_core</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">.lib</TargetExt>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>E:\Projects\Study\CameraToolKit_pipeline\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "E:/Projects/Study/CameraToolKit_pipeline/build3/vcpkg_installed/x64-windows/lib/mswu" /external:I "E:/Projects/Study/CameraToolKit_pipeline/build3/vcpkg_installed/x64-windows/include" /external:I "E:/Projects/Study/CameraToolKit_pipeline/build3/vcpkg_installed/x64-windows/include/opencv4" /Zc:__cplusplus /utf-8</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <ConformanceMode>true</ConformanceMode>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <InlineFunctionExpansion>Disabled</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <OpenMPSupport>true</OpenMPSupport>
+      <Optimization>Disabled</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level4</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;TOML_HEADER_ONLY=0;TOML_SHARED_LIB=1;_CRT_SECURE_NO_WARNINGS;NOMINMAX;WIN32_LEAN_AND_MEAN;UNICODE;_UNICODE;CMAKE_INTDIR="Debug"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_DEBUG;_WINDOWS;TOML_HEADER_ONLY=0;TOML_SHARED_LIB=1;_CRT_SECURE_NO_WARNINGS;NOMINMAX;WIN32_LEAN_AND_MEAN;UNICODE;_UNICODE;CMAKE_INTDIR=\"Debug\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>E:\Projects\Study\CameraToolKit_pipeline\include;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\lib\mswu;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\include;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\include\opencv4;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>E:\Projects\Study\CameraToolKit_pipeline\include;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\lib\mswu;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\include;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\include\opencv4;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>E:\Projects\Study\CameraToolKit_pipeline\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "E:/Projects/Study/CameraToolKit_pipeline/build3/vcpkg_installed/x64-windows/lib/mswu" /external:I "E:/Projects/Study/CameraToolKit_pipeline/build3/vcpkg_installed/x64-windows/include" /external:I "E:/Projects/Study/CameraToolKit_pipeline/build3/vcpkg_installed/x64-windows/include/opencv4" /Zc:__cplusplus /utf-8</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <ConformanceMode>true</ConformanceMode>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <OpenMPSupport>true</OpenMPSupport>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level4</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;TOML_HEADER_ONLY=0;TOML_SHARED_LIB=1;_CRT_SECURE_NO_WARNINGS;NOMINMAX;WIN32_LEAN_AND_MEAN;UNICODE;_UNICODE;CMAKE_INTDIR="Release"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;TOML_HEADER_ONLY=0;TOML_SHARED_LIB=1;_CRT_SECURE_NO_WARNINGS;NOMINMAX;WIN32_LEAN_AND_MEAN;UNICODE;_UNICODE;CMAKE_INTDIR=\"Release\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>E:\Projects\Study\CameraToolKit_pipeline\include;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\lib\mswu;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\include;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\include\opencv4;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>E:\Projects\Study\CameraToolKit_pipeline\include;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\lib\mswu;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\include;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\include\opencv4;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>E:\Projects\Study\CameraToolKit_pipeline\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "E:/Projects/Study/CameraToolKit_pipeline/build3/vcpkg_installed/x64-windows/lib/mswu" /external:I "E:/Projects/Study/CameraToolKit_pipeline/build3/vcpkg_installed/x64-windows/include" /external:I "E:/Projects/Study/CameraToolKit_pipeline/build3/vcpkg_installed/x64-windows/include/opencv4" /Zc:__cplusplus /utf-8</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <ConformanceMode>true</ConformanceMode>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <OpenMPSupport>true</OpenMPSupport>
+      <Optimization>MinSpace</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level4</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;TOML_HEADER_ONLY=0;TOML_SHARED_LIB=1;_CRT_SECURE_NO_WARNINGS;NOMINMAX;WIN32_LEAN_AND_MEAN;UNICODE;_UNICODE;CMAKE_INTDIR="MinSizeRel"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;TOML_HEADER_ONLY=0;TOML_SHARED_LIB=1;_CRT_SECURE_NO_WARNINGS;NOMINMAX;WIN32_LEAN_AND_MEAN;UNICODE;_UNICODE;CMAKE_INTDIR=\"MinSizeRel\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>E:\Projects\Study\CameraToolKit_pipeline\include;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\lib\mswu;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\include;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\include\opencv4;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>E:\Projects\Study\CameraToolKit_pipeline\include;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\lib\mswu;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\include;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\include\opencv4;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>E:\Projects\Study\CameraToolKit_pipeline\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "E:/Projects/Study/CameraToolKit_pipeline/build3/vcpkg_installed/x64-windows/lib/mswu" /external:I "E:/Projects/Study/CameraToolKit_pipeline/build3/vcpkg_installed/x64-windows/include" /external:I "E:/Projects/Study/CameraToolKit_pipeline/build3/vcpkg_installed/x64-windows/include/opencv4" /Zc:__cplusplus /utf-8</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <ConformanceMode>true</ConformanceMode>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <OpenMPSupport>true</OpenMPSupport>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level4</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;TOML_HEADER_ONLY=0;TOML_SHARED_LIB=1;_CRT_SECURE_NO_WARNINGS;NOMINMAX;WIN32_LEAN_AND_MEAN;UNICODE;_UNICODE;CMAKE_INTDIR="RelWithDebInfo"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;TOML_HEADER_ONLY=0;TOML_SHARED_LIB=1;_CRT_SECURE_NO_WARNINGS;NOMINMAX;WIN32_LEAN_AND_MEAN;UNICODE;_UNICODE;CMAKE_INTDIR=\"RelWithDebInfo\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>E:\Projects\Study\CameraToolKit_pipeline\include;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\lib\mswu;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\include;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\include\opencv4;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>E:\Projects\Study\CameraToolKit_pipeline\include;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\lib\mswu;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\include;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\include\opencv4;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="E:\Projects\Study\CameraToolKit_pipeline\CMakeLists.txt">
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule E:/Projects/Study/CameraToolKit_pipeline/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+"D:\Program Files\CMake\bin\cmake.exe" -SE:/Projects/Study/CameraToolKit_pipeline -BE:/Projects/Study/CameraToolKit_pipeline/build3 --check-stamp-file E:/Projects/Study/CameraToolKit_pipeline/build3/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\user\vcpkg\scripts\buildsystems\vcpkg.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\CMakeCXXInformation.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\CMakeCommonLanguageInclude.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\CMakeDependentOption.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\CMakeFindDependencyMacro.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\CMakeGenericSystem.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\CMakeInitializeConfigs.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\CMakeLanguageInformation.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\CMakeParseImplicitLinkInfo.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\CMakeRCInformation.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\CMakeSystemSpecificInformation.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\CMakeSystemSpecificInitialize.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\CheckCXXSourceCompiles.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\CheckIncludeFileCXX.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\CheckLibraryExists.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\Compiler\CMakeCommonCompilerMacros.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\Compiler\MSVC-CXX.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\Compiler\MSVC.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\FindOpenMP.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\FindPackageHandleStandardArgs.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\FindPackageMessage.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\FindTIFF.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\FindThreads.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\FindwxWidgets.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\Internal\CheckSourceCompiles.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\Platform\Windows-Initialize.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\Platform\Windows-MSVC-CXX.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\Platform\Windows-MSVC.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\Platform\Windows.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\Platform\WindowsPaths.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\SelectLibraryConfigurations.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\UsewxWidgets.cmake;D:\ProgramData\anaconda3\Library\lib\cmake\tiff\TiffConfig.cmake;D:\ProgramData\anaconda3\Library\lib\cmake\tiff\TiffConfigVersion.cmake;D:\ProgramData\anaconda3\Library\lib\cmake\tiff\TiffTargets-release.cmake;D:\ProgramData\anaconda3\Library\lib\cmake\tiff\TiffTargets.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\CMakeFiles\3.29.8\CMakeCXXCompiler.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\CMakeFiles\3.29.8\CMakeRCCompiler.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\CMakeFiles\3.29.8\CMakeSystem.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\absl\abslConfig.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\absl\abslConfigVersion.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\absl\abslTargets-debug.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\absl\abslTargets-release.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\absl\abslTargets.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\flatbuffers\BuildFlatBuffers.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\flatbuffers\FlatBuffersTargets-debug.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\flatbuffers\FlatBuffersTargets-release.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\flatbuffers\FlatBuffersTargets.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\flatbuffers\FlatcTargets-release.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\flatbuffers\FlatcTargets.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\flatbuffers\flatbuffers-config-version.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\flatbuffers\flatbuffers-config.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\gtest\GTestConfig.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\gtest\GTestConfigVersion.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\gtest\GTestTargets-debug.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\gtest\GTestTargets-release.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\gtest\GTestTargets.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\opencv4\OpenCVConfig-version.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\opencv4\OpenCVConfig.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\opencv4\OpenCVModules-debug.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\opencv4\OpenCVModules-release.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\opencv4\OpenCVModules.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\protobuf\protobuf-config-version.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\protobuf\protobuf-config.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\protobuf\protobuf-generate.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\protobuf\protobuf-module.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\protobuf\protobuf-options.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\protobuf\protobuf-targets-debug.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\protobuf\protobuf-targets-release.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\protobuf\protobuf-targets.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\protobuf\vcpkg-cmake-wrapper.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\quirc\quirc-config-debug.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\quirc\quirc-config-release.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\quirc\quirc-config.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\tiff\vcpkg-cmake-wrapper.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\tomlplusplus\tomlplusplusConfig.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\tomlplusplus\tomlplusplusConfigVersion.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\utf8_range\utf8_range-config.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\utf8_range\utf8_range-targets-debug.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\utf8_range\utf8_range-targets-release.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\utf8_range\utf8_range-targets.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\wxwidgets\vcpkg-cmake-wrapper.cmake;E:\Projects\Study\CameraToolKit_pipeline\vcpkg.json;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">E:\Projects\Study\CameraToolKit_pipeline\build3\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule E:/Projects/Study/CameraToolKit_pipeline/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+"D:\Program Files\CMake\bin\cmake.exe" -SE:/Projects/Study/CameraToolKit_pipeline -BE:/Projects/Study/CameraToolKit_pipeline/build3 --check-stamp-file E:/Projects/Study/CameraToolKit_pipeline/build3/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Users\user\vcpkg\scripts\buildsystems\vcpkg.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\CMakeCXXInformation.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\CMakeCommonLanguageInclude.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\CMakeDependentOption.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\CMakeFindDependencyMacro.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\CMakeGenericSystem.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\CMakeInitializeConfigs.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\CMakeLanguageInformation.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\CMakeParseImplicitLinkInfo.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\CMakeRCInformation.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\CMakeSystemSpecificInformation.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\CMakeSystemSpecificInitialize.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\CheckCXXSourceCompiles.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\CheckIncludeFileCXX.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\CheckLibraryExists.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\Compiler\CMakeCommonCompilerMacros.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\Compiler\MSVC-CXX.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\Compiler\MSVC.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\FindOpenMP.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\FindPackageHandleStandardArgs.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\FindPackageMessage.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\FindTIFF.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\FindThreads.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\FindwxWidgets.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\Internal\CheckSourceCompiles.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\Platform\Windows-Initialize.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\Platform\Windows-MSVC-CXX.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\Platform\Windows-MSVC.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\Platform\Windows.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\Platform\WindowsPaths.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\SelectLibraryConfigurations.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\UsewxWidgets.cmake;D:\ProgramData\anaconda3\Library\lib\cmake\tiff\TiffConfig.cmake;D:\ProgramData\anaconda3\Library\lib\cmake\tiff\TiffConfigVersion.cmake;D:\ProgramData\anaconda3\Library\lib\cmake\tiff\TiffTargets-release.cmake;D:\ProgramData\anaconda3\Library\lib\cmake\tiff\TiffTargets.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\CMakeFiles\3.29.8\CMakeCXXCompiler.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\CMakeFiles\3.29.8\CMakeRCCompiler.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\CMakeFiles\3.29.8\CMakeSystem.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\absl\abslConfig.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\absl\abslConfigVersion.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\absl\abslTargets-debug.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\absl\abslTargets-release.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\absl\abslTargets.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\flatbuffers\BuildFlatBuffers.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\flatbuffers\FlatBuffersTargets-debug.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\flatbuffers\FlatBuffersTargets-release.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\flatbuffers\FlatBuffersTargets.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\flatbuffers\FlatcTargets-release.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\flatbuffers\FlatcTargets.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\flatbuffers\flatbuffers-config-version.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\flatbuffers\flatbuffers-config.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\gtest\GTestConfig.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\gtest\GTestConfigVersion.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\gtest\GTestTargets-debug.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\gtest\GTestTargets-release.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\gtest\GTestTargets.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\opencv4\OpenCVConfig-version.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\opencv4\OpenCVConfig.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\opencv4\OpenCVModules-debug.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\opencv4\OpenCVModules-release.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\opencv4\OpenCVModules.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\protobuf\protobuf-config-version.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\protobuf\protobuf-config.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\protobuf\protobuf-generate.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\protobuf\protobuf-module.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\protobuf\protobuf-options.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\protobuf\protobuf-targets-debug.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\protobuf\protobuf-targets-release.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\protobuf\protobuf-targets.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\protobuf\vcpkg-cmake-wrapper.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\quirc\quirc-config-debug.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\quirc\quirc-config-release.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\quirc\quirc-config.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\tiff\vcpkg-cmake-wrapper.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\tomlplusplus\tomlplusplusConfig.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\tomlplusplus\tomlplusplusConfigVersion.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\utf8_range\utf8_range-config.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\utf8_range\utf8_range-targets-debug.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\utf8_range\utf8_range-targets-release.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\utf8_range\utf8_range-targets.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\wxwidgets\vcpkg-cmake-wrapper.cmake;E:\Projects\Study\CameraToolKit_pipeline\vcpkg.json;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">E:\Projects\Study\CameraToolKit_pipeline\build3\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule E:/Projects/Study/CameraToolKit_pipeline/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+"D:\Program Files\CMake\bin\cmake.exe" -SE:/Projects/Study/CameraToolKit_pipeline -BE:/Projects/Study/CameraToolKit_pipeline/build3 --check-stamp-file E:/Projects/Study/CameraToolKit_pipeline/build3/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Users\user\vcpkg\scripts\buildsystems\vcpkg.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\CMakeCXXInformation.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\CMakeCommonLanguageInclude.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\CMakeDependentOption.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\CMakeFindDependencyMacro.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\CMakeGenericSystem.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\CMakeInitializeConfigs.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\CMakeLanguageInformation.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\CMakeParseImplicitLinkInfo.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\CMakeRCInformation.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\CMakeSystemSpecificInformation.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\CMakeSystemSpecificInitialize.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\CheckCXXSourceCompiles.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\CheckIncludeFileCXX.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\CheckLibraryExists.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\Compiler\CMakeCommonCompilerMacros.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\Compiler\MSVC-CXX.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\Compiler\MSVC.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\FindOpenMP.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\FindPackageHandleStandardArgs.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\FindPackageMessage.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\FindTIFF.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\FindThreads.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\FindwxWidgets.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\Internal\CheckSourceCompiles.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\Platform\Windows-Initialize.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\Platform\Windows-MSVC-CXX.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\Platform\Windows-MSVC.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\Platform\Windows.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\Platform\WindowsPaths.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\SelectLibraryConfigurations.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\UsewxWidgets.cmake;D:\ProgramData\anaconda3\Library\lib\cmake\tiff\TiffConfig.cmake;D:\ProgramData\anaconda3\Library\lib\cmake\tiff\TiffConfigVersion.cmake;D:\ProgramData\anaconda3\Library\lib\cmake\tiff\TiffTargets-release.cmake;D:\ProgramData\anaconda3\Library\lib\cmake\tiff\TiffTargets.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\CMakeFiles\3.29.8\CMakeCXXCompiler.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\CMakeFiles\3.29.8\CMakeRCCompiler.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\CMakeFiles\3.29.8\CMakeSystem.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\absl\abslConfig.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\absl\abslConfigVersion.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\absl\abslTargets-debug.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\absl\abslTargets-release.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\absl\abslTargets.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\flatbuffers\BuildFlatBuffers.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\flatbuffers\FlatBuffersTargets-debug.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\flatbuffers\FlatBuffersTargets-release.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\flatbuffers\FlatBuffersTargets.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\flatbuffers\FlatcTargets-release.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\flatbuffers\FlatcTargets.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\flatbuffers\flatbuffers-config-version.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\flatbuffers\flatbuffers-config.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\gtest\GTestConfig.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\gtest\GTestConfigVersion.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\gtest\GTestTargets-debug.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\gtest\GTestTargets-release.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\gtest\GTestTargets.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\opencv4\OpenCVConfig-version.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\opencv4\OpenCVConfig.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\opencv4\OpenCVModules-debug.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\opencv4\OpenCVModules-release.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\opencv4\OpenCVModules.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\protobuf\protobuf-config-version.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\protobuf\protobuf-config.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\protobuf\protobuf-generate.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\protobuf\protobuf-module.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\protobuf\protobuf-options.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\protobuf\protobuf-targets-debug.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\protobuf\protobuf-targets-release.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\protobuf\protobuf-targets.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\protobuf\vcpkg-cmake-wrapper.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\quirc\quirc-config-debug.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\quirc\quirc-config-release.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\quirc\quirc-config.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\tiff\vcpkg-cmake-wrapper.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\tomlplusplus\tomlplusplusConfig.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\tomlplusplus\tomlplusplusConfigVersion.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\utf8_range\utf8_range-config.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\utf8_range\utf8_range-targets-debug.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\utf8_range\utf8_range-targets-release.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\utf8_range\utf8_range-targets.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\wxwidgets\vcpkg-cmake-wrapper.cmake;E:\Projects\Study\CameraToolKit_pipeline\vcpkg.json;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">E:\Projects\Study\CameraToolKit_pipeline\build3\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule E:/Projects/Study/CameraToolKit_pipeline/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+"D:\Program Files\CMake\bin\cmake.exe" -SE:/Projects/Study/CameraToolKit_pipeline -BE:/Projects/Study/CameraToolKit_pipeline/build3 --check-stamp-file E:/Projects/Study/CameraToolKit_pipeline/build3/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Users\user\vcpkg\scripts\buildsystems\vcpkg.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\CMakeCXXInformation.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\CMakeCommonLanguageInclude.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\CMakeDependentOption.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\CMakeFindDependencyMacro.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\CMakeGenericSystem.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\CMakeInitializeConfigs.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\CMakeLanguageInformation.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\CMakeParseImplicitLinkInfo.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\CMakeRCInformation.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\CMakeSystemSpecificInformation.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\CMakeSystemSpecificInitialize.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\CheckCXXSourceCompiles.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\CheckIncludeFileCXX.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\CheckLibraryExists.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\Compiler\CMakeCommonCompilerMacros.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\Compiler\MSVC-CXX.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\Compiler\MSVC.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\FindOpenMP.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\FindPackageHandleStandardArgs.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\FindPackageMessage.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\FindTIFF.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\FindThreads.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\FindwxWidgets.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\Internal\CheckSourceCompiles.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\Platform\Windows-Initialize.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\Platform\Windows-MSVC-CXX.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\Platform\Windows-MSVC.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\Platform\Windows.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\Platform\WindowsPaths.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\SelectLibraryConfigurations.cmake;D:\Program Files\CMake\share\cmake-3.29\Modules\UsewxWidgets.cmake;D:\ProgramData\anaconda3\Library\lib\cmake\tiff\TiffConfig.cmake;D:\ProgramData\anaconda3\Library\lib\cmake\tiff\TiffConfigVersion.cmake;D:\ProgramData\anaconda3\Library\lib\cmake\tiff\TiffTargets-release.cmake;D:\ProgramData\anaconda3\Library\lib\cmake\tiff\TiffTargets.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\CMakeFiles\3.29.8\CMakeCXXCompiler.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\CMakeFiles\3.29.8\CMakeRCCompiler.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\CMakeFiles\3.29.8\CMakeSystem.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\absl\abslConfig.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\absl\abslConfigVersion.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\absl\abslTargets-debug.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\absl\abslTargets-release.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\absl\abslTargets.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\flatbuffers\BuildFlatBuffers.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\flatbuffers\FlatBuffersTargets-debug.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\flatbuffers\FlatBuffersTargets-release.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\flatbuffers\FlatBuffersTargets.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\flatbuffers\FlatcTargets-release.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\flatbuffers\FlatcTargets.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\flatbuffers\flatbuffers-config-version.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\flatbuffers\flatbuffers-config.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\gtest\GTestConfig.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\gtest\GTestConfigVersion.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\gtest\GTestTargets-debug.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\gtest\GTestTargets-release.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\gtest\GTestTargets.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\opencv4\OpenCVConfig-version.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\opencv4\OpenCVConfig.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\opencv4\OpenCVModules-debug.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\opencv4\OpenCVModules-release.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\opencv4\OpenCVModules.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\protobuf\protobuf-config-version.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\protobuf\protobuf-config.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\protobuf\protobuf-generate.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\protobuf\protobuf-module.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\protobuf\protobuf-options.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\protobuf\protobuf-targets-debug.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\protobuf\protobuf-targets-release.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\protobuf\protobuf-targets.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\protobuf\vcpkg-cmake-wrapper.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\quirc\quirc-config-debug.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\quirc\quirc-config-release.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\quirc\quirc-config.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\tiff\vcpkg-cmake-wrapper.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\tomlplusplus\tomlplusplusConfig.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\tomlplusplus\tomlplusplusConfigVersion.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\utf8_range\utf8_range-config.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\utf8_range\utf8_range-targets-debug.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\utf8_range\utf8_range-targets-release.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\utf8_range\utf8_range-targets.cmake;E:\Projects\Study\CameraToolKit_pipeline\build3\vcpkg_installed\x64-windows\share\wxwidgets\vcpkg-cmake-wrapper.cmake;E:\Projects\Study\CameraToolKit_pipeline\vcpkg.json;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">E:\Projects\Study\CameraToolKit_pipeline\build3\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="E:\Projects\Study\CameraToolKit_pipeline\src\utils\logger.cpp" />
+    <ClCompile Include="E:\Projects\Study\CameraToolKit_pipeline\src\utils\image_io.cpp" />
+    <ClCompile Include="E:\Projects\Study\CameraToolKit_pipeline\src\utils\debug_dump.cpp" />
+    <ClCompile Include="E:\Projects\Study\CameraToolKit_pipeline\src\core\bit_depth.cpp" />
+    <ClCompile Include="E:\Projects\Study\CameraToolKit_pipeline\src\core\image_buffer_pool.cpp" />
+    <ClCompile Include="E:\Projects\Study\CameraToolKit_pipeline\src\core\image_node.cpp" />
+    <ClCompile Include="E:\Projects\Study\CameraToolKit_pipeline\src\core\pipeline.cpp" />
+    <ClCompile Include="E:\Projects\Study\CameraToolKit_pipeline\src\config\calibration_data.cpp" />
+    <ClCompile Include="E:\Projects\Study\CameraToolKit_pipeline\src\config\session_config.cpp" />
+    <ClCompile Include="E:\Projects\Study\CameraToolKit_pipeline\src\config\toml_io.cpp" />
+    <ClCompile Include="E:\Projects\Study\CameraToolKit_pipeline\src\calib\scm_calib.cpp" />
+    <ClCompile Include="E:\Projects\Study\CameraToolKit_pipeline\src\calib\lsc_calib.cpp" />
+    <ClCompile Include="E:\Projects\Study\CameraToolKit_pipeline\src\calib\dpc_calib.cpp" />
+    <ClCompile Include="E:\Projects\Study\CameraToolKit_pipeline\src\nodes\ob_node.cpp" />
+    <ClCompile Include="E:\Projects\Study\CameraToolKit_pipeline\src\nodes\dpc_node.cpp" />
+    <ClCompile Include="E:\Projects\Study\CameraToolKit_pipeline\src\nodes\lsc_node.cpp" />
+    <ClCompile Include="E:\Projects\Study\CameraToolKit_pipeline\src\nodes\denoise_node.cpp" />
+    <ClCompile Include="E:\Projects\Study\CameraToolKit_pipeline\src\nodes\demosaic_node.cpp" />
+    <ClCompile Include="E:\Projects\Study\CameraToolKit_pipeline\src\nodes\white_balance_node.cpp" />
+    <ClCompile Include="E:\Projects\Study\CameraToolKit_pipeline\src\nodes\ccm_node.cpp" />
+    <ClCompile Include="E:\Projects\Study\CameraToolKit_pipeline\src\nodes\tone_mapping_node.cpp" />
+    <ClCompile Include="E:\Projects\Study\CameraToolKit_pipeline\src\nodes\gamma_node.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="E:\Projects\Study\CameraToolKit_pipeline\build3\ZERO_CHECK.vcxproj">
+      <Project>{FA3446A4-6533-36D0-8ACF-A188F38CA2FF}</Project>
+      <Name>ZERO_CHECK</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

@@ -1,0 +1,1 @@
+tag=input size=256x256 channels=1 depth=2 bit_depth=BitDepth(effective=12, container=16, low_aligned=yes, max_dn=4095) min=64 max=4000 mean=[2181.36, 0, 0, 0] stddev=[911.475, 0, 0, 0]

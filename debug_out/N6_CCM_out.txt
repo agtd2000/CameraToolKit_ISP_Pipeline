@@ -1,0 +1,1 @@
+tag=N6_CCM_out size=256x256 channels=3 depth=2 bit_depth=BitDepth(effective=12, container=16, low_aligned=yes, max_dn=4095) min=0 max=4095 mean=[3285.37, 2126.91, 2912.13, 0] stddev=[1017.01, 908.486, 1079.09, 0]

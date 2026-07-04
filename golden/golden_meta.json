@@ -1,0 +1,50 @@
+{
+  "input": "E:\\Projects\\Study\\CameraToolKit_pipeline\\test_raw.png",
+  "bits": 12,
+  "max_dn": 4095,
+  "black_level": 64,
+  "gains_rgb": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "ccm_matrix": [
+    [
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "ccm_offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "gamma": 2.2,
+  "bayer_pattern": "RGGB (cv2.COLOR_BayerBG2BGR)",
+  "lsc_gain_map": null,
+  "output_dir": "E:\\Projects\\Study\\CameraToolKit_pipeline\\golden",
+  "golden_image": "golden_image.tiff",
+  "intermediate_npy": {
+    "N0_ob": "golden_N0_ob.npy",
+    "N1_dpc": "golden_N1_dpc.npy",
+    "N2_lsc": "golden_N2_lsc.npy",
+    "N3_denoise": "golden_N3_denoise.npy",
+    "N4_demosaic": "golden_N4_demosaic.npy",
+    "N5_wb": "golden_N5_wb.npy",
+    "N6_ccm": "golden_N6_ccm.npy",
+    "N7_tonemapping": "golden_N7_tonemapping.npy",
+    "N8_gamma": "golden_N8_gamma.npy"
+  },
+  "timestamp": "2026-07-03T15:14:39.649211"
+}

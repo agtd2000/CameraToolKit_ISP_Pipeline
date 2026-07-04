@@ -1,0 +1,10 @@
+^E:\PROJECTS\STUDY\CAMERATOOLKIT_PIPELINE\BUILD3\CMAKEFILES\A953BA89E08E33B9518F830F6D5B433F\GENERATE.STAMP.RULE
+setlocal
+"D:\Program Files\CMake\bin\cmake.exe" -SE:/Projects/Study/CameraToolKit_pipeline -BE:/Projects/Study/CameraToolKit_pipeline/build3 --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file E:/Projects/Study/CameraToolKit_pipeline/build3/CameraToolKitPipeline.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

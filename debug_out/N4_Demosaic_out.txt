@@ -1,0 +1,1 @@
+tag=N4_Demosaic_out size=256x256 channels=3 depth=2 bit_depth=BitDepth(effective=12, container=16, low_aligned=yes, max_dn=4095) min=0 max=3936 mean=[2126.46, 2126.91, 2127.34, 0] stddev=[908.615, 908.486, 907.587, 0]

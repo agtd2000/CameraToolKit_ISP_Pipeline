@@ -1,0 +1,53 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project>
+  <ProjectOutputs>
+    <ProjectOutput>
+      <FullPath>E:\Projects\Study\CameraToolKit_pipeline\build3\x64\Release\ZERO_CHECK</FullPath>
+    </ProjectOutput>
+    <ProjectOutput>
+      <FullPath>E:\Projects\Study\CameraToolKit_pipeline\build3\bin\Release\isp_app.exe</FullPath>
+    </ProjectOutput>
+    <ProjectOutput>
+      <FullPath>E:\Projects\Study\CameraToolKit_pipeline\build3\bin\Release\isp_run.exe</FullPath>
+    </ProjectOutput>
+    <ProjectOutput>
+      <FullPath>E:\Projects\Study\CameraToolKit_pipeline\build3\bin\Release\scm_calib.exe</FullPath>
+    </ProjectOutput>
+    <ProjectOutput>
+      <FullPath>E:\Projects\Study\CameraToolKit_pipeline\build3\bin\Release\test_ccm.exe</FullPath>
+    </ProjectOutput>
+    <ProjectOutput>
+      <FullPath>E:\Projects\Study\CameraToolKit_pipeline\build3\bin\Release\test_concurrency.exe</FullPath>
+    </ProjectOutput>
+    <ProjectOutput>
+      <FullPath>E:\Projects\Study\CameraToolKit_pipeline\build3\bin\Release\test_demosaic.exe</FullPath>
+    </ProjectOutput>
+    <ProjectOutput>
+      <FullPath>E:\Projects\Study\CameraToolKit_pipeline\build3\bin\Release\test_dpc.exe</FullPath>
+    </ProjectOutput>
+    <ProjectOutput>
+      <FullPath>E:\Projects\Study\CameraToolKit_pipeline\build3\bin\Release\test_gamma.exe</FullPath>
+    </ProjectOutput>
+    <ProjectOutput>
+      <FullPath>E:\Projects\Study\CameraToolKit_pipeline\build3\bin\Release\test_ob.exe</FullPath>
+    </ProjectOutput>
+    <ProjectOutput>
+      <FullPath>E:\Projects\Study\CameraToolKit_pipeline\build3\bin\Release\test_pipeline.exe</FullPath>
+    </ProjectOutput>
+    <ProjectOutput>
+      <FullPath>E:\Projects\Study\CameraToolKit_pipeline\build3\bin\Release\test_scm_calib.exe</FullPath>
+    </ProjectOutput>
+    <ProjectOutput>
+      <FullPath>E:\Projects\Study\CameraToolKit_pipeline\build3\bin\Release\test_tone_mapping.exe</FullPath>
+    </ProjectOutput>
+    <ProjectOutput>
+      <FullPath>E:\Projects\Study\CameraToolKit_pipeline\build3\bin\Release\test_wb.exe</FullPath>
+    </ProjectOutput>
+    <ProjectOutput>
+      <FullPath>E:\Projects\Study\CameraToolKit_pipeline\build3\x64\Release\ALL_BUILD</FullPath>
+    </ProjectOutput>
+  </ProjectOutputs>
+  <ContentFiles />
+  <SatelliteDlls />
+  <NonRecipeFileRefs />
+</Project>

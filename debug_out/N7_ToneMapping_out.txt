@@ -1,0 +1,1 @@
+tag=N7_ToneMapping_out size=256x256 channels=3 depth=0 bit_depth=BitDepth(effective=12, container=16, low_aligned=yes, max_dn=4095) min=0 max=255 mean=[204.567, 132.441, 181.343, 0] stddev=[63.3414, 56.5658, 67.1965, 0]

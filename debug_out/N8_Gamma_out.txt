@@ -1,0 +1,1 @@
+tag=N8_Gamma_out size=256x256 channels=3 depth=0 bit_depth=BitDepth(effective=12, container=16, low_aligned=yes, max_dn=4095) min=0 max=255 mean=[226.084, 183.616, 212.903, 0] stddev=[42.7356, 42.6019, 45.1255, 0]

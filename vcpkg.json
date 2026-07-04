@@ -1,0 +1,12 @@
+{
+  "$schema": "https://raw.githubusercontent.com/microsoft/vcpkg-tool/main/docs/vcpkg.schema.json",
+  "name": "cameratoolkit-pipeline",
+  "version": "1.0.0",
+  "description": "Industrial camera ISP pipeline module (bit-depth agnostic, thread-safe)",
+  "dependencies": [
+    "opencv4",
+    "wxwidgets",
+    "tomlplusplus",
+    "gtest"
+  ]
+}
